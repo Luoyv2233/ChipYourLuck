@@ -78,10 +78,11 @@ int main() {
     // test_crcc_calculation();
     // test_storage_flash();
     // test_flash_storage_fault();
+    // test_flash_storage_analyze();
   }
 
   // current test
-  test_flash_storage_analyze();
+  test_flash_storage();
 
   while (1) {
     if (uart_read_byte(&receivedBytes)) {
