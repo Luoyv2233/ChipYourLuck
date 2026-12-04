@@ -1,0 +1,17 @@
+#ifndef CHIPYOURLUCK_APP_CONFIG_H
+#define CHIPYOURLUCK_APP_CONFIG_H
+
+#define APP_TEST_LED   0
+#define APP_TEST_595   1
+#define APP_TEST_QSPI  2
+#define APP_TEST_UART  3
+
+#ifndef APP_TEST_MODE
+#define APP_TEST_MODE APP_TEST_LED
+#endif
+
+#if APP_TEST_MODE < APP_TEST_LED || APP_TEST_MODE > APP_TEST_UART
+#error "APP_TEST_MODE must be 0 (LED), 1 (595), 2 (QSPI) or 3 (UART)"
+#endif
+
+#endif
